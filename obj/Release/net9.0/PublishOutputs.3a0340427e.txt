@@ -1,0 +1,12 @@
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/BuggyBackend
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/appsettings.Development.json
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/appsettings.json
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/BuggyBackend.dll
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/BuggyBackend.deps.json
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/BuggyBackend.runtimeconfig.json
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/BuggyBackend.pdb
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/Microsoft.AspNetCore.OpenApi.dll
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/Microsoft.OpenApi.dll
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.Swagger.dll
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/brandonestrada/Downloads/EstradaBBuggyBackend/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
